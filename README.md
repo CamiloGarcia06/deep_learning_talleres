@@ -10,6 +10,8 @@ Repositorio con los talleres del curso de Deep Learning. El entorno corre Jupyte
 | `jupyter/limpieza-de-datos.ipynb` | Limpieza y preprocesamiento de datos |
 | `jupyter/variables-categoricas.ipynb` | Tratamiento de variables categoricas |
 | `jupyter/train.ipynb` | Entrenamiento del modelo |
+| `jupyter/hyperopt_ga.ipynb` | Optimizacion de hiperparametros con GA, CMA-ES, DE y NSGA-II |
+| `jupyter/hyperopt_ga_experimentos.ipynb` | 3 experimentos por algoritmo evolutivo (12 configuraciones comparadas) |
 
 ## Dependencias
 
@@ -20,6 +22,7 @@ El proyecto usa **Python 3.11** y las siguientes librerias (definidas en `requir
 | Manipulacion de datos | `numpy`, `pandas` |
 | Visualizacion | `matplotlib`, `seaborn` |
 | ML / Deep Learning | `scikit-learn`, `tensorflow`, `keras` |
+| Algoritmos Evolutivos | `deap`, `cma` |
 | Jupyter | `jupyterlab`, `ipywidgets` |
 | Utilidades | `kagglehub` |
 

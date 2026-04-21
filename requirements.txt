@@ -17,3 +17,7 @@ ipywidgets
 
 # Utilities
 kagglehub
+
+# Genetic Algorithms / Evolutionary Optimization
+deap
+cma
