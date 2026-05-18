@@ -7,8 +7,8 @@ matplotlib
 seaborn
 
 # Machine Learning / Deep Learning
+# tensorflow is provided by the base image (tensorflow/tensorflow:*-gpu-jupyter) with CUDA wired up
 scikit-learn
-tensorflow
 keras
 
 # Jupyter

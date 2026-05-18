@@ -8,4 +8,6 @@ services:
       - .:/app
     environment:
       - PYTHONDONTWRITEBYTECODE=1
+    devices:
+      - nvidia.com/gpu=all
     restart: unless-stopped
